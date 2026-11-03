@@ -65,8 +65,11 @@
     1.0.0.0 R. Deen
     - Initial version
 
+    1.0.0.1 Namrata Malarout
+    - Updated min and max values to -180 to 180 for earth_north_direction, nutation_longitude, nutation_obliquity,
+      apparent_right_ascension and right_ascension as metadata contains negative values.
   </comment>
-  <last_modification_date_time>2025-07-09T00:00Z</last_modification_date_time>
+  <last_modification_date_time>2026-11-03T00:00Z</last_modification_date_time>
 
   <!--                     -->
   <!--  Attributes: BEGIN  -->
@@ -119,8 +122,8 @@
     <DD_Value_Domain>
       <enumeration_flag>false</enumeration_flag>
       <value_data_type>ASCII_Real</value_data_type>
-      <minimum_value>0.0</minimum_value>
-      <maximum_value>360.0</maximum_value>
+      <minimum_value>-180.0</minimum_value>
+      <maximum_value>180.0</maximum_value>
       <unit_of_measure_type>Units_of_Angle</unit_of_measure_type>
       <specified_unit_id>deg</specified_unit_id>
     </DD_Value_Domain>
@@ -275,8 +278,8 @@
     <DD_Value_Domain>
       <enumeration_flag>false</enumeration_flag>
       <value_data_type>ASCII_Real</value_data_type>
-      <minimum_value>0.0</minimum_value>
-      <maximum_value>360.0</maximum_value>
+      <minimum_value>-180.0</minimum_value>
+      <maximum_value>180.0</maximum_value>
       <unit_of_measure_type>Units_of_Angle</unit_of_measure_type>
       <specified_unit_id>deg</specified_unit_id>
     </DD_Value_Domain>
@@ -429,8 +432,8 @@
     <DD_Value_Domain>
       <enumeration_flag>false</enumeration_flag>
       <value_data_type>ASCII_Real</value_data_type>
-      <minimum_value>0.0</minimum_value>
-      <maximum_value>360.0</maximum_value>
+      <minimum_value>-180.0</minimum_value>
+      <maximum_value>180.0</maximum_value>
       <unit_of_measure_type>Units_of_Angle</unit_of_measure_type>
       <specified_unit_id>deg</specified_unit_id>
     </DD_Value_Domain>
@@ -448,8 +451,8 @@
     <DD_Value_Domain>
       <enumeration_flag>false</enumeration_flag>
       <value_data_type>ASCII_Real</value_data_type>
-      <minimum_value>0.0</minimum_value>
-      <maximum_value>360.0</maximum_value>
+      <minimum_value>-180.0</minimum_value>
+      <maximum_value>180.0</maximum_value>
       <unit_of_measure_type>Units_of_Angle</unit_of_measure_type>
       <specified_unit_id>deg</specified_unit_id>
     </DD_Value_Domain>
@@ -665,8 +668,8 @@
     <DD_Value_Domain>
       <enumeration_flag>false</enumeration_flag>
       <value_data_type>ASCII_Real</value_data_type>
-      <minimum_value>0.0</minimum_value>
-      <maximum_value>360.0</maximum_value>
+      <minimum_value>-180.0</minimum_value>
+      <maximum_value>180.0</maximum_value>
       <unit_of_measure_type>Units_of_Angle</unit_of_measure_type>
       <specified_unit_id>deg</specified_unit_id>
     </DD_Value_Domain>
